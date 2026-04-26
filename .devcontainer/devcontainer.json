@@ -1,0 +1,12 @@
+{
+  "name": "RDP-Sky High Speed",
+  "image": "mcr.microsoft.com/devcontainers/base:debian",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-azuretools.vscode-docker"]
+    }
+  },
+  "postCreateCommand": "sudo apt update && sudo apt install -y lxde tightvncserver wget curl && docker run -d -p 6070:80 dorowu/ubuntu-desktop-lxde-vnc",
+  "forwardPorts": [6070]
+}
+
